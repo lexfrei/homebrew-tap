@@ -5,45 +5,49 @@
 class Ailine < Formula
   desc "Real-time statusline for Claude Code"
   homepage "https://github.com/lexfrei/ailine"
-  version "1.10.2"
+  version "2.0.0"
   license "BSD-3-Clause"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lexfrei/ailine/archive/refs/tags/v1.11.1.tar.gz"
-      sha256 "c46e6106f1156dd2b4d4443d3ca4876a563b9e27faab906445c81b8bd5fef7fe"
+      url "https://github.com/lexfrei/ailine/releases/download/v2.0.0/ailine_darwin_amd64.tar.gz"
+      sha256 "7b565ab716e2d6bdfe40735ee04f52c1a5f762f916c58c9373ca7ae16560bf86"
 
       define_method(:install) do
         bin.install "ailine"
         bin.install_symlink "ailine" => "claudeline"
+        doc.install "BUN_LICENSE.md", "THIRD_PARTY_NOTICES.txt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lexfrei/ailine/releases/download/v1.10.2/ailine_darwin_arm64.tar.gz"
-      sha256 "83f0ff1ca194b1b803d8793207a6cd336ec4ba7d099b0875379e5e0ba26b292f"
+      url "https://github.com/lexfrei/ailine/releases/download/v2.0.0/ailine_darwin_arm64.tar.gz"
+      sha256 "248babb553847f556b89ef4c97a197ba5c4350f2c6761f0057b9cad8323acbbd"
 
       define_method(:install) do
         bin.install "ailine"
         bin.install_symlink "ailine" => "claudeline"
+        doc.install "BUN_LICENSE.md", "THIRD_PARTY_NOTICES.txt"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lexfrei/ailine/releases/download/v1.10.2/ailine_linux_amd64.tar.gz"
-      sha256 "2830c1394b56af56f0cb39153e8337734df088d5e0daf9a9388c7092e527c6f2"
+      url "https://github.com/lexfrei/ailine/releases/download/v2.0.0/ailine_linux_amd64.tar.gz"
+      sha256 "eead87536155e85646e628b9bc43fb0a84fae6a75dc0703ea59f656e6f1a73e3"
       define_method(:install) do
         bin.install "ailine"
         bin.install_symlink "ailine" => "claudeline"
+        doc.install "BUN_LICENSE.md", "THIRD_PARTY_NOTICES.txt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lexfrei/ailine/releases/download/v1.10.2/ailine_linux_arm64.tar.gz"
-      sha256 "02830e83fec6c07d72e0f81d348a9f50462ff2c7ed0a696acacd88d5b8d046b2"
+      url "https://github.com/lexfrei/ailine/releases/download/v2.0.0/ailine_linux_arm64.tar.gz"
+      sha256 "529cf711948a403053ea6b2f86dda0d01c6574978c428571793cf34d9d3d402e"
       define_method(:install) do
         bin.install "ailine"
         bin.install_symlink "ailine" => "claudeline"
+        doc.install "BUN_LICENSE.md", "THIRD_PARTY_NOTICES.txt"
       end
     end
   end
