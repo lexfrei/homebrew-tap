@@ -5,13 +5,13 @@
 class McpTg < Formula
   desc "MCP server for the Telegram Client API (MTProto, user account)"
   homepage "https://github.com/lexfrei/mcp-tg"
-  version "1.10.0"
+  version "1.11.0"
   license "BSD-3-Clause"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lexfrei/mcp-tg/releases/download/v1.10.0/mcp-tg_1.10.0_darwin_amd64.tar.gz"
-      sha256 "2cd31103b885972ce7bb167e0ef29065b6e13f3f5d79f93020730617ead73e43"
+      url "https://github.com/lexfrei/mcp-tg/releases/download/v1.11.0/mcp-tg_1.11.0_darwin_amd64.tar.gz"
+      sha256 "02da42da2190169723f227dae96004d833054b6ccad9e1334fda32c782d20372"
 
       define_method(:install) do
         bin.install "mcp-tg"
@@ -48,8 +48,8 @@ class McpTg < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lexfrei/mcp-tg/releases/download/v1.10.0/mcp-tg_1.10.0_darwin_arm64.tar.gz"
-      sha256 "53f4c69497a6e1eaef34e416c13781dd1ddd8f6dc0dcb39b9607e19683286698"
+      url "https://github.com/lexfrei/mcp-tg/releases/download/v1.11.0/mcp-tg_1.11.0_darwin_arm64.tar.gz"
+      sha256 "a71637e7e95118c7f187aab4a5c223ffd67bfaf546a948d32e7b638758fb5ab6"
 
       define_method(:install) do
         bin.install "mcp-tg"
@@ -89,8 +89,8 @@ class McpTg < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lexfrei/mcp-tg/releases/download/v1.10.0/mcp-tg_1.10.0_linux_amd64.tar.gz"
-      sha256 "60d1e018209b4ad639085b8042c21ed9a1d4195e050de07bf4e62cc5c6d55e25"
+      url "https://github.com/lexfrei/mcp-tg/releases/download/v1.11.0/mcp-tg_1.11.0_linux_amd64.tar.gz"
+      sha256 "104ad7e26e24c6f2b22862aaf23526e8a9231f92876f19fb8bdb0e64d60d4bf8"
       define_method(:install) do
         bin.install "mcp-tg"
 
@@ -126,8 +126,8 @@ class McpTg < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lexfrei/mcp-tg/releases/download/v1.10.0/mcp-tg_1.10.0_linux_arm64.tar.gz"
-      sha256 "be97dc2b3cf7171c7bab56afe0745c748c4370520bd292d7fc138c988a6e494b"
+      url "https://github.com/lexfrei/mcp-tg/releases/download/v1.11.0/mcp-tg_1.11.0_linux_arm64.tar.gz"
+      sha256 "7a9c65176bc7a97e8ed7d4b74cb190f834a5ccdf5e41e3c3dbd10bcf025cfe46"
       define_method(:install) do
         bin.install "mcp-tg"
 
@@ -165,7 +165,7 @@ class McpTg < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       The public build ships no Telegram credentials, and the daemon cannot log
       in by itself. Three steps, then it survives reboots on its own:
 
