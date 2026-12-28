@@ -5,13 +5,13 @@
 class McpTg < Formula
   desc "MCP server for the Telegram Client API (MTProto, user account)"
   homepage "https://github.com/lexfrei/mcp-tg"
-  version "2.0.0"
+  version "2.1.0"
   license "BSD-3-Clause"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lexfrei/mcp-tg/releases/download/v2.0.0/mcp-tg_2.0.0_darwin_amd64.tar.gz"
-      sha256 "2c16a69b5ea6be1f999a7263513e9552dd409b5b6bafbc03e007f8d23546326a"
+      url "https://github.com/lexfrei/mcp-tg/releases/download/v2.1.0/mcp-tg_2.1.0_darwin_amd64.tar.gz"
+      sha256 "b17a8c3686371544d682b8f850970775a4eb0da0115f57528b024bf634219223"
 
       define_method(:install) do
         bin.install "mcp-tg"
@@ -48,8 +48,8 @@ class McpTg < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lexfrei/mcp-tg/releases/download/v2.0.0/mcp-tg_2.0.0_darwin_arm64.tar.gz"
-      sha256 "cefb9a578fd66d9ed1d294170e99d1309ddcb8d6bd3dce89bd6409e15a1193d3"
+      url "https://github.com/lexfrei/mcp-tg/releases/download/v2.1.0/mcp-tg_2.1.0_darwin_arm64.tar.gz"
+      sha256 "cc3174753b652325f6bb8601967961ee8d2bda5d9da1945a872bad200bc62546"
 
       define_method(:install) do
         bin.install "mcp-tg"
@@ -89,8 +89,8 @@ class McpTg < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lexfrei/mcp-tg/releases/download/v2.0.0/mcp-tg_2.0.0_linux_amd64.tar.gz"
-      sha256 "c3517f9b39ce23578671a82df8c9c4baf3eb66a1edf29800a435102c5a4e8b5e"
+      url "https://github.com/lexfrei/mcp-tg/releases/download/v2.1.0/mcp-tg_2.1.0_linux_amd64.tar.gz"
+      sha256 "c1099fbe643c59d968b55c108b21cd251385263ac8b225bc0fffdf3e104e9e96"
       define_method(:install) do
         bin.install "mcp-tg"
 
@@ -126,8 +126,8 @@ class McpTg < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lexfrei/mcp-tg/releases/download/v2.0.0/mcp-tg_2.0.0_linux_arm64.tar.gz"
-      sha256 "39d650b5590b463dd8eb1e817b54150f6c49b45f9af15522ddc4fc5b8a5ae116"
+      url "https://github.com/lexfrei/mcp-tg/releases/download/v2.1.0/mcp-tg_2.1.0_linux_arm64.tar.gz"
+      sha256 "314797cd1ec445a62dc793cfee6f9841fd0f25b75d2d2f22a1627ca92a59824d"
       define_method(:install) do
         bin.install "mcp-tg"
 
